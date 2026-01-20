@@ -1,0 +1,34 @@
+Metadata-Version: 2.4
+Name: app
+Version: 0.1.0
+Summary: Python 3.9 project scaffold
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+
+# Python 3.9 project
+
+## Requirements
+- Python **3.9.x**
+
+## Setup (Windows PowerShell)
+
+Create and activate a virtual environment:
+
+```powershell
+py -3.9 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+pip install -e .
+```
+
+Run the app:
+
+```powershell
+python -m app
+```
+
+## Project layout
+- `src/app/`: application package (entry point is `python -m app`)
+- `requirements.txt`: runtime dependencies
+
